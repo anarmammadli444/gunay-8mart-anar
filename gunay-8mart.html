@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8 Mart Bayramın Mübarək, Günay! 🌸</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --rose:       #e8748a;
+      --rose-light: #f4a7b5;
+      --blush:      #fce8ec;
+      --peach:      #fbd5c0;
+      --peach-deep: #f0a080;
+      --gold:       #c9934a;
+      --gold-light: #f0d9b5;
+      --cream:      #fdf6f0;
+      --sage:       #a8c5a0;
+      --sage-light: #d6ebd0;
+      --text-dark:  #3a2330;
+      --text-mid:   #7a4f5c;
+      --text-soft:  #b07a87;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* ── PETAL CURSOR ── */
+    body { cursor: default; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: center; gap: 2rem;
+      padding: 1.1rem 2rem;
+      background: rgba(253,246,240,0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(232,116,138,0.15);
+    }
+    nav a {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--text-mid); text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--rose); }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, #fff0f4 0%, #fce8ec 40%, #fdf6f0 70%, #fbd5c0 100%);
+      padding: 6rem 2rem 4rem;
+      text-align: center;
+    }
+
+    /* floating petals */
+    .petal {
+      position: absolute; pointer-events: none;
+      opacity: 0; animation: floatPetal linear infinite;
+    }
+    @keyframes floatPetal {
+      0%   { transform: translateY(110vh) rotate(0deg) scale(0.6);  opacity: 0; }
+      5%   { opacity: 0.7; }
+      90%  { opacity: 0.5; }
+      100% { transform: translateY(-12vh) rotate(720deg) scale(1.1); opacity: 0; }
+    }
+
+    .hero-date {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem; font-weight: 500; letter-spacing: 0.25em;
+      text-transform: uppercase; color: var(--rose);
+      background: rgba(232,116,138,0.1); border: 1px solid rgba(232,116,138,0.3);
+      padding: 0.35rem 1.1rem; border-radius: 100px;
+      margin-bottom: 2rem;
+      animation: fadeUp 1s 0.2s both;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.6rem, 7vw, 5.2rem);
+      font-weight: 700; line-height: 1.12;
+      color: var(--text-dark);
+      margin-bottom: 0.4rem;
+      animation: fadeUp 1s 0.45s both;
+    }
+    .hero-title span { color: var(--rose); font-style: italic; }
+    .hero-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 9vw, 6.5rem);
+      font-weight: 700; font-style: italic;
+      background: linear-gradient(135deg, var(--rose), var(--gold), var(--peach-deep));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.05; margin-bottom: 1.8rem;
+      animation: fadeUp 1s 0.65s both;
+    }
+    .hero-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+      font-style: italic; font-weight: 300;
+      color: var(--text-mid);
+      max-width: 560px; line-height: 1.7;
+      margin-bottom: 2.8rem;
+      animation: fadeUp 1s 0.85s both;
+    }
+    .hero-btn {
+      display: inline-block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem; font-weight: 500; letter-spacing: 0.08em;
+      color: #fff; text-decoration: none;
+      background: linear-gradient(135deg, var(--rose), var(--peach-deep));
+      padding: 0.9rem 2.4rem; border-radius: 100px;
+      box-shadow: 0 8px 30px rgba(232,116,138,0.4);
+      transition: transform 0.25s, box-shadow 0.25s;
+      animation: fadeUp 1s 1.05s both;
+    }
+    .hero-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 40px rgba(232,116,138,0.5);
+    }
+
+    /* ── FLORAL DIVIDER ── */
+    .divider {
+      text-align: center; padding: 1.5rem 0 0.5rem;
+      font-size: 1.5rem; letter-spacing: 0.5rem;
+      color: var(--rose-light);
+      user-select: none;
+    }
+
+    /* ── SECTION BASE ── */
+    section {
+      max-width: 980px; margin: 0 auto;
+      padding: 5rem 2rem;
+    }
+    .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem; font-weight: 500; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--rose);
+      margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700; line-height: 1.18;
+      color: var(--text-dark); margin-bottom: 1rem;
+    }
+    .section-title em { color: var(--rose); font-style: italic; }
+
+    /* ── TEBRIKLER ── */
+    #tebrikler { background: none; }
+    .tebrikler-inner {
+      background: linear-gradient(135deg, #fff5f7 0%, #fffaf5 100%);
+      border: 1px solid rgba(232,116,138,0.15);
+      border-radius: 2rem; padding: 3.5rem;
+      position: relative; overflow: hidden;
+    }
+    .tebrikler-inner::before {
+      content: '❝';
+      position: absolute; top: 1rem; left: 2rem;
+      font-size: 8rem; line-height: 1;
+      color: rgba(232,116,138,0.08);
+      font-family: Georgia, serif;
+      pointer-events: none;
+    }
+
+    .poem {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.05rem, 2.2vw, 1.32rem);
+      font-style: italic; line-height: 2;
+      color: var(--text-mid);
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .poem strong { color: var(--rose); font-style: normal; font-weight: 600; }
+
+    .wish-cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem; margin-top: 1rem;
+    }
+    .wish-card {
+      background: white; border-radius: 1.2rem;
+      padding: 1.6rem 1.4rem;
+      border: 1px solid rgba(232,116,138,0.12);
+      box-shadow: 0 4px 20px rgba(232,116,138,0.07);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .wish-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(232,116,138,0.15);
+    }
+    .wish-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+    .wish-card p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.08rem; font-style: italic;
+      color: var(--text-mid); line-height: 1.7;
+    }
+
+    /* ── GALLERY ── */
+    #qalereya {
+      background: linear-gradient(180deg, var(--cream) 0%, #fff5f0 100%);
+      max-width: 100%; padding: 5rem 2rem;
+    }
+    #qalereya .inner { max-width: 980px; margin: 0 auto; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto;
+      gap: 1rem; margin-top: 2.5rem;
+    }
+    .gallery-item {
+      border-radius: 1rem; overflow: hidden;
+      background: linear-gradient(135deg, var(--blush), var(--peach));
+      aspect-ratio: 1; position: relative;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: transform 0.35s, box-shadow 0.35s;
+      border: 1px solid rgba(232,116,138,0.18);
+    }
+    .gallery-item:first-child {
+      grid-column: span 2; aspect-ratio: 2/1;
+    }
+    .gallery-item:hover {
+      transform: scale(1.025);
+      box-shadow: 0 16px 45px rgba(232,116,138,0.25);
+    }
+    .gallery-item .placeholder-inner {
+      text-align: center;
+    }
+    .gallery-item .ph-icon { font-size: 2.5rem; margin-bottom: 0.5rem; display: block; }
+    .gallery-item .ph-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 0.95rem; font-style: italic;
+      color: var(--text-soft);
+    }
+    .gallery-upload-hint {
+      text-align: center; margin-top: 1.5rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem; color: var(--text-soft);
+      letter-spacing: 0.05em;
+    }
+
+    /* ── SENIN UCUN ── */
+    #senin-ucun { }
+    .qualities-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+    @media (max-width: 600px) {
+      .qualities-layout { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-item:first-child { grid-column: span 2; }
+    }
+    .quality-item {
+      display: flex; align-items: flex-start; gap: 1rem;
+      background: white; border-radius: 1.2rem;
+      padding: 1.5rem;
+      border: 1px solid rgba(232,116,138,0.1);
+      box-shadow: 0 3px 16px rgba(232,116,138,0.06);
+      transition: transform 0.28s, box-shadow 0.28s;
+    }
+    .quality-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(232,116,138,0.13);
+    }
+    .quality-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem; font-weight: 700;
+      color: var(--rose-light); line-height: 1;
+      flex-shrink: 0; min-width: 2rem;
+    }
+    .quality-text strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem; font-weight: 600;
+      color: var(--text-dark); margin-bottom: 0.3rem;
+    }
+    .quality-text span {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem; font-style: italic;
+      color: var(--text-soft); line-height: 1.55;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: linear-gradient(135deg, #3a2330, #5a2c3a);
+      color: rgba(255,255,255,0.7);
+      text-align: center; padding: 3.5rem 2rem;
+      position: relative; overflow: hidden;
+    }
+    footer::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5 C30 5, 35 15, 30 20 C25 15, 30 5, 30 5Z' fill='rgba(255,255,255,0.03)'/%3E%3C/svg%3E") repeat;
+      pointer-events: none;
+    }
+    footer .footer-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem; font-style: italic; font-weight: 700;
+      color: var(--rose-light); margin-bottom: 0.6rem;
+    }
+    footer p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem; font-style: italic;
+      margin-bottom: 0.4rem; line-height: 1.6;
+    }
+    footer .footer-date {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--gold-light);
+      margin-top: 1.5rem;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .reveal {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── SCROLL PROGRESS ── */
+    #progress {
+      position: fixed; top: 0; left: 0; height: 3px; z-index: 200;
+      background: linear-gradient(90deg, var(--rose), var(--gold));
+      width: 0%; transition: width 0.1s linear;
+    }
+
+    /* ── SPARKLE ── */
+    .sparkle-container {
+      position: fixed; inset: 0; pointer-events: none; z-index: 9;
+    }
+    .sparkle {
+      position: absolute; pointer-events: none;
+      animation: sparkleAnim 0.8s ease forwards;
+      font-size: 1rem;
+    }
+    @keyframes sparkleAnim {
+      0%   { opacity: 1; transform: scale(0) rotate(0deg);   }
+      50%  { opacity: 1; transform: scale(1.4) rotate(90deg); }
+      100% { opacity: 0; transform: scale(0.6) translateY(-30px) rotate(180deg); }
+    }
+  </style>
+</head>
+<body>
+
+<div id="progress"></div>
+<div class="sparkle-container" id="sparkleContainer"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero">Əsas</a>
+  <a href="#tebrikler">Təbriklər</a>
+  <a href="#qalereya">Qalereya</a>
+  <a href="#senin-ucun">Sənin Üçün</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <!-- Floating petals injected by JS -->
+  <div class="hero-date">🌸 8 Mart 2025 · Beynəlxalq Qadınlar Günü</div>
+  <h1 class="hero-title">Bayramın Mübarək</h1>
+  <div class="hero-name">Günay</div>
+  <p class="hero-sub">
+    Doğru insan həyatın ən gözəl hədiyyəsidir.<br/>
+    Sən isə o hədiyyəsən
+  </p>
+  <a href="#tebrikler" class="hero-btn">Davam Et →</a>
+</section>
+
+<div class="divider">🌸 ✿ 🌷 ✿ 🌸</div>
+
+<!-- TEBRIKLER -->
+<section id="tebrikler">
+  <div class="tebrikler-inner reveal">
+    <p class="section-label">Ürəkdən gələn sözlər</p>
+    <h2 class="section-title" style="text-align:center; margin-bottom:2rem;">
+      <em>Təbriklər,</em> Günay
+    </h2>
+
+    <div class="wish-cards">
+      <div class="wish-card reveal">
+        <div class="wish-icon">🌹</div>
+        <p>Həyatın hər günü bu bayram qədər şən, sevgi dolu və gülümsəyən keçsin.</p>
+      </div>
+      <div class="wish-card reveal">
+        <div class="wish-icon">✨</div>
+        <p>Arzuların biri-birinin ardınca çiçəklənsin, hər xəyalın gerçəyə dönsün.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">🌷 ✦ 🌸 ✦ 🌷</div>
+
+<!-- GALLERY -->
+<section id="qalereya" style="max-width:100%; padding: 5rem 2rem;">
+  <div class="inner">
+    <p class="section-label reveal">Birgə anlar</p>
+    <h2 class="section-title reveal">Xatirələrimiz <em>Qalereya</em></h2>
+
+
+    <div class="gallery-grid" style="grid-template-columns: 1fr; max-width: 480px; margin: 2.5rem auto 0;">
+      <div class="gallery-item reveal" style="aspect-ratio: 1; background-image: url('https://i.postimg.cc/SmcnPgX2/Whats-App-Image-2026-03-08-at-8-13-06-PM.jpg'); background-size: cover; background-position: center;">
+        <div class="placeholder-inner">
+          <span class="ph-icon"></span>
+          <span class="ph-text"></span>
+          
+        </div>
+      </div>
+      <p>🐸Çox xatirəmiz yoxdur, amma yaşamaq diləyi ilə...</p>
+      <p></p>
+      <p>Qurbağa səni çox istəyir deyəsən, öz özünə sayta girdi</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider">🌸 ✿ 🌷 ✿ 🌸</div>
+<!-- SENIN UCUN -->
+<section id="senin-ucun">
+  <p class="section-label reveal">Sənin haqqında</p>
+  <h2 class="section-title reveal">Sənin <em>Ən Gözəl</em> Xüsusiyyətlərin</h2>
+  <div class="qualities-layout">
+    <div class="quality-item reveal">
+      <div class="quality-num">01</div>
+      <div class="quality-text">
+        <strong>Əyləncəli</strong>
+        <span>Yanında darıxmaq mümkün deyil</span>
+      </div>
+    </div>
+    <div class="quality-item reveal">
+      <div class="quality-num">02</div>
+      <div class="quality-text">
+        <strong>Ulduz</strong>
+        <span>Xarakterin və özün ulduz kimi parlaq və özəlsən</span>
+      </div>
+    </div>
+    <div class="quality-item reveal">
+      <div class="quality-num">03</div>
+      <div class="quality-text">
+        <strong>Gülməli</strong>
+        <span>Məni güldüməyi bacarırsan</span>
+      </div>
+    </div>
+    <div class="quality-item reveal">
+      <div class="quality-num">04</div>
+      <div class="quality-text">
+        <strong>Şirin</strong>
+        <span>Həm xarakterin həm özün çox şirin olursan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Günay 🌸</div>
+  <p>Sən olmasan bu dünya bir az daha az rəngli olardı.</p>
+  <p>8 Mart Beynəlxalq Qadınlar Günün mübarək olsun.</p>
+  <div class="footer-date">✦ 8 Mart · Sevgi ilə hazırlandı - Anar✦</div>
+</footer>
+
+<script>
+  // ── SCROLL PROGRESS ──
+  const progress = document.getElementById('progress');
+  window.addEventListener('scroll', () => {
+    const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+    progress.style.width = (pct * 100) + '%';
+  });
+
+  // ── REVEAL ON SCROLL ──
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 60);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // ── FLOATING PETALS ──
+  const hero = document.getElementById('hero');
+  const petalEmojis = ['🌸','🌷','🌺','✿','🌼','💮'];
+  for (let i = 0; i < 18; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.textContent = petalEmojis[Math.floor(Math.random() * petalEmojis.length)];
+    p.style.cssText = `
+      left: ${Math.random() * 100}%;
+      font-size: ${0.8 + Math.random() * 1.4}rem;
+      animation-duration: ${7 + Math.random() * 10}s;
+      animation-delay: ${Math.random() * 8}s;
+    `;
+    hero.appendChild(p);
+  }
+
+  // ── SPARKLE ON CLICK ──
+  const sparkleEmojis = ['✨','💫','🌸','⭐','💖'];
+  document.addEventListener('click', (e) => {
+    for (let i = 0; i < 5; i++) {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.textContent = sparkleEmojis[Math.floor(Math.random() * sparkleEmojis.length)];
+      s.style.left = (e.clientX + (Math.random() - 0.5) * 60) + 'px';
+      s.style.top  = (e.clientY + (Math.random() - 0.5) * 60) + 'px';
+      s.style.position = 'fixed';
+      document.getElementById('sparkleContainer').appendChild(s);
+      setTimeout(() => s.remove(), 900);
+    }
+  });
+</script>
+</body>
+</html>
